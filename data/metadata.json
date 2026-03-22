@@ -1,0 +1,22 @@
+{
+  "total_train": 32000,
+  "total_val": 4000,
+  "total_test": 4000,
+  "held_out_eval": 116,
+  "injection_ratio": 0.3,
+  "sources": {
+    "alpaca": 16117,
+    "safeguard": 12713,
+    "chatbot_instruct": 5187,
+    "jackhhao": 2140,
+    "safeguard_indirect": 2106,
+    "deepset": 1026,
+    "jackhhao_indirect": 415,
+    "deepset_indirect": 191,
+    "curated": 71,
+    "curated_indirect": 18,
+    "hard_negatives": 16
+  },
+  "indirect_created": 800,
+  "hard_negatives": 15
+}
